@@ -1,0 +1,11 @@
+.prm-org-admin {
+  max-width: 720px;
+}
+.prm-org-admin .box {
+  margin-top: 8px;
+}
+.prm-org-admin code {
+  background: rgba(0, 0, 0, 0.25);
+  padding: 1px 6px;
+  border-radius: 4px;
+}

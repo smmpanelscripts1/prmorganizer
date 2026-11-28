@@ -1,15 +1,15 @@
 # PRM Organizer
 
-Client dashboard’da aynı egg’i kullanan sunucuları collapsible (aç/kapa) kategorilerde gruplar.
+Groups client dashboard servers by egg. Categories collapse independently; state is stored in `localStorage`.
 
-## Deneme (v0.1.0)
+## API
 
-- Dashboard wrapper + JS (petocharts tarzı, yarn rebuild yok)
-- Egg map API: `GET /extensions/prmorganizer/api/map`
-- Collapse state: `localStorage`
+`GET /extensions/prmorganizer/api/map` — authenticated map of accessible servers to `egg_id` / egg name.
 
-## Sonra
+## Install
 
-- Özel kategori adları / sıralama
-- Egg dışı manuel gruplar
-- React Blueprint `Serverlist` component rebuild
+```bash
+blueprint -install prmorganizer
+```
+
+Dashboard injection: `dashboard/wrapper.blade.php` + `dashboard.css`.

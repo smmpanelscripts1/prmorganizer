@@ -3,7 +3,7 @@ info:
   identifier: "prmorganizer"
   description: "Client dashboard'da aynı egg'i kullanan sunucuları açılır/kapanır kategorilerde gruplar."
   flags: ""
-  version: "0.1.3"
+  version: "0.1.6"
   target: "beta-2026-08"
   author: "Peto"
   icon: "icon.jpg"

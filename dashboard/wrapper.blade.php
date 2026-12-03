@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="/assets/extensions/prmorganizer/dashboard.style.css?v=0.1.4">
+<link rel="stylesheet" href="/assets/extensions/prmorganizer/dashboard.style.css?v=0.1.6">
 <script>
 (function () {
   if (window.__prmOrganizerInit) return;

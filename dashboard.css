@@ -35,10 +35,11 @@
 .prm-org-stats-anchor {
   display: block;
   width: 100%;
-  height: 0;
+  height: auto;
   margin: 0;
   padding: 0;
-  pointer-events: none;
+  pointer-events: auto;
+  overflow-anchor: none;
 }
 
 .prm-org-head {
@@ -106,14 +107,10 @@
   display: none !important;
 }
 
-/* petocharts defaults: check/power ~40, bulk bar 50 — never raise checks above bulk */
+/* petocharts: check/power stay above rows; stats/select-all are in-flow now */
 .pc-dash-check,
-.pc-dash-power,
-.pc-dash-all {
+.pc-dash-power {
   z-index: 40 !important;
-}
-#pc-user-stats {
-  z-index: 45 !important;
 }
 .pc-dash-bulk {
   z-index: 80 !important;
